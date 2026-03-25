@@ -1,0 +1,8 @@
+{
+  "name": "BeatFlow",
+  "description": "BeatFlow is the premier B2B marketplace for original demo tracks, connecting the world's brightest creators with global music industry leaders.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
